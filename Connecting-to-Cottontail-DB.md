@@ -1,4 +1,4 @@
-Communication with Cottontail DB is facilitated by [gRPC](https://grpc.io/). By default, the gRPC endpoint runs on **port 1865**. The server provides four different services: one for data definition (DDL), one for data management (DML one for queries (DQL) and one for transaction support (TXN).
+Communication with Cottontail DB is facilitated by [gRPC](https://grpc.io/). By default, the gRPC endpoint runs on **port 1865**. The server provides four different services: one for data definition (DDL), one for data management (DML) one for executing queries (DQL) and one for transaction support (TXN).
 
 To connect to Cottontail DB, you must first generate the model classes and stubs using the gRPC library of your preference based on the programming environment you use. You can find the latest definitions [here](https://github.com/vitrivr/cottontaildb-proto).
 
@@ -22,4 +22,4 @@ Once you have included that dependency, you can create a connection as follows (
     val client = SimpleClient(channel)
 ```
 
-You can find a project with examples [here](https://github.com/vitrivr/cottontaildb-examples).
+You can find a dedicated repository with simple examples for Java and Kotlin [here](https://github.com/vitrivr/cottontaildb-examples).
