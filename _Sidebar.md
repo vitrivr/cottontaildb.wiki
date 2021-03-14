@@ -1,6 +1,6 @@
 Using Cottontail DB
 
-1. [Setup](https://github.com/vitrivr/cottontaildb/wiki/Configuration)
+1. [Setup](https://github.com/vitrivr/cottontaildb/wiki/Setup)
 2. [Configuration](https://github.com/vitrivr/cottontaildb/wiki/Configuration)
 3. [Connecting to Cottontail DB](https://github.com/vitrivr/cottontaildb/wiki/Connecting-to-Cottontail-DB)
 
