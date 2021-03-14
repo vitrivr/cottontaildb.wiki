@@ -1,4 +1,3 @@
-## Compatibility
 The following table lists the compatibility matrix of Cottontail DB, Cineast and the catalogue format.
 
 | Cottontail DB Version  | Cineast Version  | Catalogue Version  |
