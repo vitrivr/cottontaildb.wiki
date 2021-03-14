@@ -12,7 +12,6 @@ Here you find a complete list of parameters that you can set:
 | mapdb         | pageShift       | yes      | 22      | Size of a single Map DB page in terms of power of two (2^x).               |              
 | mapdb         | lockTimeout     | yes      | 1000    | Amount of milliseconds to wait for a file lock.                            |
 | server        | port            | yes      | 1865    | The port to use for the gRPC server.                                       |
-| server        | keepAliveMs     | yes      | 500     | The number of milliseconds to keep gRPC server threads alive.              |                         
 | server        | certFile        | no       | n/a     | The certificate file for TLS in gRPC communication.                        |              
 | server        | privateKey      | no       | n/a     | The private key file for TLS in gRPC communication.                        |
 | execution     | coreThreads     | yes      | #CPU/2  | The number of core threads for the main query execution thread pool.       |    
