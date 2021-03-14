@@ -1,4 +1,4 @@
-The following table lists the compatibility matrix of Cottontail DB, Cineast and the catalogue format.
+The following table lists the compatibility matrix for [Cottontail DB](https://github.com/vitrivr/cottontaildb/), [Cineast](https://github.com/vitrivr/cineast) and the catalogue format. Please make sure that you're using the right combination of versions.
 
 | Cottontail DB Version  | Cineast Version  | Catalogue Version  |
 | ---------------------- |:----------------:| ------------------:|
