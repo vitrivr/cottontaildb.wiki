@@ -13,7 +13,7 @@ To get a list of available CLI commands, type `help`. Currently, there is type-a
 
 There are pre-built Docker containers for Cottontail DB on [DockerHub](https://hub.docker.com/repository/docker/vitrivr/cottontaildb) for every release version starting from *0.12.5*. You can run it using the following command
 
-``docker run -it --name cottontaildb -p 1865:1865 -v /path/to/data/folder/on/host:/cottontaildb-data vitrivr/cottontaildb:latest``
+``docker run -it --name cottontaildb vitrivr/cottontaildb:latest``
 
 It is important to expose the Cottontail DB port using `-p 1865:1865` (adjust if you're using a different port) and to map the data directory from the host machine into the container using `-v`. The data directory is expected to contain a valid `config.json` file!
 
