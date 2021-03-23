@@ -17,6 +17,8 @@ There are pre-built Docker containers for Cottontail DB on [DockerHub](https://h
 
 It is important to expose the Cottontail DB port using `-p 1865:1865` (adjust if you're using a different port) and to map the data directory from the host machine into the container using `-v`. The data directory is expected to contain a valid `config.json` file!
 
+Also, if you're running the container in detached mode `-d`, then you should switch-off the CLI in the `config.json`, since otherwise, it may cause problems.
+
 Please mind, that publication on GitHub packages has been discontinued!
 
 ### Using Cottontail DB as Maven Dependency
