@@ -11,13 +11,13 @@ To get a list of available CLI commands, type `help`. Currently, there is type-a
 
 ### Using Cottontail DB Docker Container
 
-There are pre-built Docker containers for Cottontail DB for every release version. You can run it using the following command
+There are pre-built Docker containers for Cottontail DB on [DockerHub](https://hub.docker.com/repository/docker/vitrivr/cottontaildb) for every release version starting from *0.12.5*. You can run it using the following command
 
-``docker run -it --name cottontaildb -p 1865:1865 -v /path/to/volume:/cottontaildb-data docker.pkg.github.com/vitrivr/cottontaildb/cottontaildb:<version>``
+``docker run -it --name cottontaildb -p 1865:1865 -v /path/to/data/folder/on/host:/cottontaildb-data vitrivr/cottontaildb:latest``
 
-It is important to expose the Cottontail DB port using `-p 1865:1865` (adjust if you'reusing a different port) and to map the data directory from the host into the container using `-v`. The data directory is expected to contain a valid `config.json` file!
+It is important to expose the Cottontail DB port using `-p 1865:1865` (adjust if you're using a different port) and to map the data directory from the host machine into the container using `-v`. The data directory is expected to contain a valid `config.json` file!
 
-Please mind, that you need to login into GitHub in order to be able to download the Docker image. See official [manual](https://help.github.com/en/packages/using-github-packages-with-your-projects-ecosystem/configuring-docker-for-use-with-github-packages) for further information.
+Please mind, that publication on GitHub packages has been discontinued!
 
 ### Using Cottontail DB as Maven Dependency
 
