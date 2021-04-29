@@ -15,7 +15,7 @@ Here you find a complete list of parameters that you can set:
 | server        | certFile        | no       | n/a     | The certificate file for TLS in gRPC communication.                        |              
 | server        | privateKey      | no       | n/a     | The private key file for TLS in gRPC communication.                        |
 | execution     | coreThreads     | yes      | #CPU/2  | The number of core threads for the main query execution thread pool.       |    
-| execution     | maxThreads      | yes      | #CPU    | The maximum number of threads for the main query execution thread pool.    |                         
+| execution     | maxThreads      | yes      | 25      | The maximum number of threads for the main query execution thread pool.    |                         
 | execution     | keepAliveMs     | yes      | 1000    | The number of milliseconds to keep unused query execution threads alive.   |      
 | execution     | queueSize       | yes      | 100     | The queue size for the query execution thread pool.                        |
 | cache         | planCacheSize   | yes      | 100     | The size of the query plan cache.                                          |    
