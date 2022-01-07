@@ -11,7 +11,7 @@ To get a list of available CLI commands, type `help`. Currently, there is type-a
 
 ### Using Cottontail DB Docker Container
 
-There are pre-built Docker containers of Cottontail DB for the `linux/amd64` and `linux/arm64` platforms on [DockerHub](https://hub.docker.com/repository/docker/vitrivr/cottontaildb) for every release version starting from *0.12.5*. You can run it using the following command
+There are pre-built Docker containers of Cottontail DB for the `linux/amd64` (starting from version *0.12.5*) and `linux/arm64` (starting from version *0.13.3*) platforms on [DockerHub](https://hub.docker.com/repository/docker/vitrivr/cottontaildb) for every release version. You can run it using the following command
 
 ``docker run -it -p 1865:1865 -v /path/to/folder/on/host:/cottontaildb-data vitrivr/cottontaildb:latest``
 
