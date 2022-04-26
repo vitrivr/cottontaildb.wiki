@@ -29,7 +29,7 @@ You can also use Cottontail DB as Maven dependency, e.g., for use in embedded mo
 <dependency>
   <groupId>org.vitrivr</groupId>
   <artifactId>cottontaildb</artifactId>
-  <version>0.14.1</version>
+  <version>0.15.0</version>
 </dependency>
 ```
 
