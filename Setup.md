@@ -1,13 +1,4 @@
-You can download Cottontail DB releases from the [releases](https://github.com/vitrivr/cottontaildb/releases) page or build the distributions from the source. Distributions can be started by executing `bin/cottontaildb` (Unix) or `bin/cottontaildb.bat` (Windows). 
-
-Cottontail DB requires a path to a valid configuration file as a program argument, i.e., ``bin/cottontaildb /path/to/your/config.json`` Once Cottontail DB has started, you should see the following log message and the CLI prompt: 
-
-```
-Cottontail DB server is up and running at port 1865 ! Hop along...
-cottontaildb> 
-```
-
-To get a list of available CLI commands, type `help`. Currently, there is type-ahead for commands, schemas and entities.
+You can download Cottontail DB releases from the [releases](https://github.com/vitrivr/cottontaildb/releases) page or build the distributions from the source.
 
 ### Using Cottontail DB Docker Container
 
