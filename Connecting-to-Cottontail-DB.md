@@ -7,7 +7,7 @@ For Kotlin and Java, there is also a Maven dependency, which includes pre-built 
 ```xml
 <dependency>
   <groupId>org.vitrivr</groupId>
-  <artifactId>cottontaildb-proto</artifactId>
+  <artifactId>cottontaildb-client</artifactId>
   <version>[version]</version>
 </dependency>
 ```
