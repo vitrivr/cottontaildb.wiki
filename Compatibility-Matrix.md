@@ -2,6 +2,7 @@ The following table lists the compatibility matrix for [Cottontail DB](https://g
 
 | Cottontail DB Version  | Driver version | Cineast Version  | Catalogue Version  |
 | ---------------------- |:--------------:|:----------------:|:------------------:|
+| 0.16.0                 |0.16.0          | none             | 3.1                |
 | 0.15.0                 |0.14.0          | none             | 3                  |
 | 0.14.0 - 0.14.2        |0.13.0          | 3.7.0 - 3.10.0   | 2                  |
 | 0.13.0 - 0.13.3        |0.13.0          | 3.7.0 - 3.10.0   | 2                  |
