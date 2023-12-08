@@ -22,6 +22,7 @@ Once you have included that dependency, you can create a connection as follows (
     val client = SimpleClient(channel)
 ```
 
+We recommend use of the ``SimpleClient``, which is (as the name implies) easier to use.
+
 You can find a dedicated repository with simple examples for Java and Kotlin [here](https://github.com/vitrivr/cottontaildb-examples).
 
-There is also a Python Client [here](https://github.com/Spiess/cottontaildb-python-client)
